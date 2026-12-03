@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Birthday Surprise ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="experience">
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A tiny universe, made just for you</div>
+      <div class="orb">✦</div>
+      <h1>Hey, <span class="recipient">Chikuuuuuuu</span>…</h1>
+      <p class="lead">There’s something I’ve been waiting to show you.</p>
+      <button class="primary" data-next="intro">Open your surprise <span>↗</span></button>
+      <p class="micro">Best experienced with your heart open ♡</p>
+    </section>
+
+    <section class="screen" id="intro">
+      <div class="eyebrow">Chapter 01 · A day worth celebrating</div>
+      <h2>Today is not just another day.</h2>
+      <p class="story">Today, the world got a little brighter—because someone like you came into it. And even when we’re away from home, I hope this little corner feels like a warm hug made of words.</p>
+      <div class="floating-hearts">♡　✧　♡　✧　♡</div>
+      <button class="primary" data-next="cake">There’s more… <span>→</span></button>
+    </section>
+
+    <section class="screen" id="cake">
+      <div class="eyebrow">Chapter 02 · Make a wish</div>
+      <h2>A little birthday magic</h2>
+      <p class="lead">Tap the candles to make your wish.</p>
+      <div class="cake-wrap">
+        <div class="flames">
+          <button class="flame" aria-label="Blow out candle 1">🕯️</button>
+          <button class="flame" aria-label="Blow out candle 2">🕯️</button>
+          <button class="flame" aria-label="Blow out candle 3">🕯️</button>
+        </div>
+        <div class="cake">
+          <div class="icing"></div>
+          <div class="cake-top">HAPPY<br> BIRTHDAY</div>
+          <div class="cake-bottom"></div>
+        </div>
+      </div>
+      <p class="micro" id="wishHint">Three wishes. No limits. ✨</p>
+      <button class="primary hidden" id="cakeNext" data-next="memories">Wish made? Continue <span>→</span></button>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="eyebrow">Chapter 03 · Little moments, big meaning</div>
+      <h2>Some memories deserve their own little sky.</h2>
+      <p class="story">Favourite pictures here. Every photo holds a moment—and every moment reminds me how lucky I am to know you.</p>
+      <div class="gallery">
+        <div class="photo"><img src="../WhatsApp%20Image%202026-11-14%20at%2017.57.12.jpeg" alt="Memory 1" /></div>
+        <div class="photo"><img src="../photobooth%20%283%29.png" alt="Memory 2" /></div>
+        <div class="photo"><img src="../photobooth-io-gif.gif" alt="Memory 3" /></div>
+      </div>
+      <p class="micro">A few little treasures from your story.</p>
+      <div class="memory-actions">
+        <button class="primary" data-next="letter">One last thing… <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="eyebrow">Chapter 04 · From my heart</div>
+      <h2>A letter for you</h2>
+      <article class="letter">
+        <p>Happy birthday, <strong class="recipient">Chikuuuuuuu</strong>! ♡</p>
+        <p>I wish I could make today feel as special as you make the people around you feel. Even though we’re away from home, I hope you feel surrounded by love, warmth, and all the little things that make you smile.</p>
+        <p>Thank you for being exactly who you are. I hope this new year brings you peaceful days, brave dreams, unexpected happiness, and countless reasons to smile. Whenever life feels a little heavy, remember: you matter more than you know, and you are so deeply appreciated.</p>
+        <p>Distance may change where we celebrate, but it could never make this day any less special.</p>
+        <p class="sign">With lots of love,<br><span class="sender">Someone who cares about you</span></p>
+      </article>
+      <button class="primary" data-next="final">Reveal the final surprise <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="eyebrow">The final chapter · But not the end</div>
+      <div class="final-star">✧</div>
+      <h1>Keep shining,<br><span class="recipient">Chikuuuuuuu</span>.</h1>
+      <p class="lead">May this year be kind to your heart and beautiful to your soul.</p>
+      <div class="final-message">Happy Birthday! 🎂<br><span>Here’s to more memories, more laughter, and more little moments.</span></div>
+      <button class="primary" id="celebrate">Make it sparkle ✨</button>
+      <button class="text-button" id="restart">Replay your surprise ↺</button>
+    </section>
+  </main>
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
