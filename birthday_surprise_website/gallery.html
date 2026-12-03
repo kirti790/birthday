@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Gallery ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="gallery-page">
+    <section class="gallery-shell">
+      <div class="eyebrow">A tiny album of lovely moments</div>
+      <h1>Our little memories</h1>
+      <p class="lead">Some pictures are worth keeping forever.</p>
+
+      <div class="slideshow" role="region" aria-label="Photo slideshow" aria-roledescription="carousel" tabindex="0">
+        <div class="gallery-card active" aria-hidden="false">
+          <img src="../WhatsApp%20Image%202026-11-14%20at%2017.57.12.jpeg" alt="Memory 1" />
+        </div>
+        <div class="gallery-card" aria-hidden="true">
+          <img src="../photobooth%20%283%29.png" alt="Memory 2" />
+        </div>
+        <div class="gallery-card" aria-hidden="true">
+          <img src="../photobooth-io-gif.gif" alt="Memory 3" />
+        </div>
+        <div class="slide-controls">
+          <button class="slide-arrow" id="previousSlide" type="button" aria-label="Previous photo">←</button>
+          <button class="slide-arrow" id="nextSlide" type="button" aria-label="Next photo">→</button>
+        </div>
+      </div>
+
+      <div class="gallery-actions">
+        <a href="index.html" class="secondary-button">Back to surprise <span>↩</span></a>
+      </div>
+    </section>
+  </main>
+  <script src="gallery.js"></script>
+</body>
+</html>
